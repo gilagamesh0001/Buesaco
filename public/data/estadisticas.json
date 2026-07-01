@@ -1,0 +1,28 @@
+{
+  "goleadores": [
+    { "jugador": "Juan Pérez", "equipo": "e1", "goles": 6 },
+    { "jugador": "Carlos Muñoz", "equipo": "e5", "goles": 5 },
+    { "jugador": "Andrés López", "equipo": "e9", "goles": 4 },
+    { "jugador": "Diego Ramírez", "equipo": "e6", "goles": 4 },
+    { "jugador": "Mateo Ruiz", "equipo": "e11", "goles": 3 },
+    { "jugador": "Sebastián Ortiz", "equipo": "e13", "goles": 3 }
+  ],
+  "vallaMenosVencida": [
+    { "equipo": "e1", "golesRecibidos": 1, "partidos": 3 },
+    { "equipo": "e5", "golesRecibidos": 2, "partidos": 3 },
+    { "equipo": "e9", "golesRecibidos": 2, "partidos": 3 },
+    { "equipo": "e13", "golesRecibidos": 3, "partidos": 3 }
+  ],
+  "fairPlay": [
+    { "equipo": "e1", "amarillas": 2, "rojas": 0 },
+    { "equipo": "e9", "amarillas": 3, "rojas": 0 },
+    { "equipo": "e5", "amarillas": 4, "rojas": 0 },
+    { "equipo": "e11", "amarillas": 4, "rojas": 1 }
+  ],
+  "generales": {
+    "totalGoles": 42,
+    "totalPartidos": 14,
+    "totalAmarillas": 28,
+    "totalRojas": 2
+  }
+}

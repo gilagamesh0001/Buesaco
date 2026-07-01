@@ -1,0 +1,18 @@
+[
+  { "id": "e1", "nombre": "Festival de Festivales", "ciudad": "Buesaco", "escudo": "https://api.dicebear.com/9.x/shapes/svg?seed=festival&backgroundColor=ffd700" },
+  { "id": "e2", "nombre": "Los Paisitas", "ciudad": "Pasto", "escudo": "https://api.dicebear.com/9.x/shapes/svg?seed=paisitas&backgroundColor=e63946" },
+  { "id": "e3", "nombre": "Alianza Sureña", "ciudad": "Ipiales", "escudo": "https://api.dicebear.com/9.x/shapes/svg?seed=alianza&backgroundColor=22c55e" },
+  { "id": "e4", "nombre": "Osbol Sport", "ciudad": "Pasto", "escudo": "https://api.dicebear.com/9.x/shapes/svg?seed=osbol&backgroundColor=06b6d4" },
+  { "id": "e5", "nombre": "Fortaleza FC", "ciudad": "Tumaco", "escudo": "https://api.dicebear.com/9.x/shapes/svg?seed=fortaleza&backgroundColor=3b82f6" },
+  { "id": "e6", "nombre": "Futuras Estrellas", "ciudad": "Buesaco", "escudo": "https://api.dicebear.com/9.x/shapes/svg?seed=estrellas&backgroundColor=f59e0b" },
+  { "id": "e7", "nombre": "Cóndor FC", "ciudad": "Túquerres", "escudo": "https://api.dicebear.com/9.x/shapes/svg?seed=condor&backgroundColor=8b5cf6" },
+  { "id": "e8", "nombre": "Real Nariño", "ciudad": "La Unión", "escudo": "https://api.dicebear.com/9.x/shapes/svg?seed=narino&backgroundColor=ef4444" },
+  { "id": "e9", "nombre": "Galeras FC", "ciudad": "Pasto", "escudo": "https://api.dicebear.com/9.x/shapes/svg?seed=galeras&backgroundColor=10b981" },
+  { "id": "e10", "nombre": "Juvenil Sur", "ciudad": "Sandoná", "escudo": "https://api.dicebear.com/9.x/shapes/svg?seed=juvenil&backgroundColor=f97316" },
+  { "id": "e11", "nombre": "Atlético Buesaco", "ciudad": "Buesaco", "escudo": "https://api.dicebear.com/9.x/shapes/svg?seed=atletico&backgroundColor=eab308" },
+  { "id": "e12", "nombre": "Deportivo Cauca", "ciudad": "Mercaderes", "escudo": "https://api.dicebear.com/9.x/shapes/svg?seed=cauca&backgroundColor=14b8a6" },
+  { "id": "e13", "nombre": "Volcanes FC", "ciudad": "Yacuanquer", "escudo": "https://api.dicebear.com/9.x/shapes/svg?seed=volcanes&backgroundColor=dc2626" },
+  { "id": "e14", "nombre": "Andinos Sport", "ciudad": "Chachagüí", "escudo": "https://api.dicebear.com/9.x/shapes/svg?seed=andinos&backgroundColor=0ea5e9" },
+  { "id": "e15", "nombre": "Real Pacífico", "ciudad": "Barbacoas", "escudo": "https://api.dicebear.com/9.x/shapes/svg?seed=pacifico&backgroundColor=84cc16" },
+  { "id": "e16", "nombre": "Sporting Buesaco", "ciudad": "Buesaco", "escudo": "https://api.dicebear.com/9.x/shapes/svg?seed=sporting&backgroundColor=facc15" }
+]

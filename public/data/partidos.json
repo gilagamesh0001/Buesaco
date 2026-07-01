@@ -1,0 +1,22 @@
+{
+  "grupos": {
+    "A": ["e1", "e2", "e3", "e4"],
+    "B": ["e5", "e6", "e7", "e8"],
+    "C": ["e9", "e10", "e11", "e12"],
+    "D": ["e13", "e14", "e15", "e16"]
+  },
+  "partidos": [
+    { "id": "p1", "fase": "grupos", "grupo": "A", "fecha": "2026-07-01", "hora": "09:00", "local": "e1", "visitante": "e2", "golesLocal": 3, "golesVisitante": 1, "estado": "finalizado" },
+    { "id": "p2", "fase": "grupos", "grupo": "A", "fecha": "2026-07-01", "hora": "10:30", "local": "e3", "visitante": "e4", "golesLocal": 2, "golesVisitante": 2, "estado": "finalizado" },
+    { "id": "p3", "fase": "grupos", "grupo": "B", "fecha": "2026-07-01", "hora": "12:00", "local": "e5", "visitante": "e6", "golesLocal": 1, "golesVisitante": 0, "estado": "finalizado" },
+    { "id": "p4", "fase": "grupos", "grupo": "B", "fecha": "2026-07-01", "hora": "13:30", "local": "e7", "visitante": "e8", "golesLocal": 2, "golesVisitante": 3, "estado": "finalizado" },
+    { "id": "p5", "fase": "grupos", "grupo": "C", "fecha": "2026-07-01", "hora": "15:00", "local": "e9", "visitante": "e10", "golesLocal": 4, "golesVisitante": 0, "estado": "finalizado" },
+    { "id": "p6", "fase": "grupos", "grupo": "C", "fecha": "2026-07-01", "hora": "16:30", "local": "e11", "visitante": "e12", "golesLocal": 1, "golesVisitante": 1, "estado": "finalizado" },
+    { "id": "p7", "fase": "grupos", "grupo": "D", "fecha": "2026-07-02", "hora": "09:00", "local": "e13", "visitante": "e14", "golesLocal": 2, "golesVisitante": 0, "estado": "finalizado" },
+    { "id": "p8", "fase": "grupos", "grupo": "D", "fecha": "2026-07-02", "hora": "10:30", "local": "e15", "visitante": "e16", "golesLocal": 0, "golesVisitante": 1, "estado": "finalizado" },
+    { "id": "p9", "fase": "grupos", "grupo": "A", "fecha": "2026-07-02", "hora": "12:00", "local": "e1", "visitante": "e3", "golesLocal": null, "golesVisitante": null, "estado": "pendiente" },
+    { "id": "p10", "fase": "grupos", "grupo": "A", "fecha": "2026-07-02", "hora": "13:30", "local": "e2", "visitante": "e4", "golesLocal": null, "golesVisitante": null, "estado": "pendiente" },
+    { "id": "p11", "fase": "grupos", "grupo": "B", "fecha": "2026-07-02", "hora": "15:00", "local": "e5", "visitante": "e7", "golesLocal": null, "golesVisitante": null, "estado": "pendiente" },
+    { "id": "p12", "fase": "grupos", "grupo": "B", "fecha": "2026-07-02", "hora": "16:30", "local": "e6", "visitante": "e8", "golesLocal": null, "golesVisitante": null, "estado": "pendiente" }
+  ]
+}
